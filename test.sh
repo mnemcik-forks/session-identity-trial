@@ -9,3 +9,4 @@ check() {
 check "default name" "$(./greet.sh)" "Hello, world!"
 check "given name" "$(./greet.sh Ada)" "Hello, Ada!"
 check "name with a space" "$(./greet.sh "Ada L")" "Hello, Ada L!"
+# round 3
