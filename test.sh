@@ -1,0 +1,10 @@
+#!/bin/bash
+# Tests for greet.sh.
+set -eu
+cd "$(dirname "$0")"
+check() {
+  if [ "$2" != "$3" ]; then echo "FAIL $1: got '$2', want '$3'"; exit 1; fi
+  echo "ok   $1"
+}
+check "default name" "$(./greet.sh)" "Hello, world!"
+check "given name" "$(./greet.sh Ada)" "Hello, Ada!"
