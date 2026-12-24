@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+#
+# CodeRabbit config for mnemcik/session-identity-trial (as consigliere's).
+# Reference: https://docs.coderabbit.ai/guides/configure-coderabbit
+
+language: en-US
+early_access: false
+tone_instructions: |
+  A small test repository. Keep reviews concise and actionable.
+  Don't restate obvious things or add decorative commentary.
+
+reviews:
+  profile: chill
+  request_changes_workflow: true
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+
+  # Reviews only on request (`@coderabbitai review`); the maintainer side asks per PR.
+  auto_review:
+    enabled: false
+    drafts: false
+    base_branches:
+      - main
+    ignore_usernames:
+      - "goreleaserbot"
+
+chat:
+  auto_reply: true
